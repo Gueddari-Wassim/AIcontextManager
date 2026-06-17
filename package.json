@@ -18,6 +18,14 @@
     "typecheck": "tsc --noEmit",
     "prepublishOnly": "npm run build"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gueddari-Wassim/AIcontextManager.git"
+  },
+  "homepage": "https://github.com/Gueddari-Wassim/AIcontextManager#readme",
+  "bugs": {
+    "url": "https://github.com/Gueddari-Wassim/AIcontextManager/issues"
+  },
   "keywords": [
     "ai",
     "context",
